@@ -1,0 +1,5 @@
+# Local artefacts only; the entry ships main.py, README.md and LICENSE.
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
